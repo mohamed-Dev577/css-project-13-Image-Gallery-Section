@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.gallery{
+    padding: 60px 20px;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+.section-title{
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+.gallery-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.gallery-item{
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.gallery-item img{
+    width: 100%;
+    display: block;
+    transition: 0.3s;
+}
+.gallery-item img:hover{
+    transform: scale(1.1);
+}
